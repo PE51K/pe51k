@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-    <img src="./assets/header-light.svg" alt="Gregory Matsnev, AI Solutions Architect. From business requirements to LLM agents in production: 5+ years, thousands of users, terabytes of data, eval-gated releases." width="100%">
+    <img src="./assets/header-light.svg" alt="Gregory Matsnev, AI Solutions Architect. From business process to AI in production: 5+ years with clients, tens of client projects, 90%+ of them in production, thousands of users, terabytes of data." width="100%">
   </picture>
 </p>
 
@@ -14,17 +14,24 @@
 
 ## 👋 About me
 
-I'm an AI Solutions Architect with 5+ years of client-facing AI delivery. I turn a business process into an AI system in production: I run discovery with the client, design the agents, search and integrations, build a prototype, agree on the evals and success metrics that decide whether it works, and roll it out with the engineers. I have owned tens of client projects this way, and more than 90% of them reached production.
+I'm an AI Solutions Architect with 5+ years of client AI delivery. I turn a business process into an AI system in production, from discovery and the technical proposal to solution design, a pilot and rollout. I have owned tens of client projects this way, and more than 90% of them reached production.
 
-## ⚙️ What I do
+## 🧩 What I design
+
+- 🤖 **Agents.** I design agents that plan, call tools and hand work to each other.
+- 📚 **RAG.** I build search that finds the right passage among millions of documents.
+- 🧑‍💻 **Copilots.** I put an assistant inside the tools that sales managers and lawyers already use.
+- 🔌 **Automation.** I connect AI to the CRM and email, so routine requests close without a person.
+- 🎛️ **Fine-tuning.** I pick a small open-weight model when the data has to stay private.
+- 📈 **Predictive ML.** I use forecasting and classification where a classic model beats an LLM.
+- 🎙️ **Voice.** I build assistants that transcribe meetings and answer questions about them.
+
+## ⚙️ How I deliver
 
 - 🧭 **Discovery.** I map how a team works today and where AI saves real time or money.
-- 📝 **Proposals.** I scope the project with the client and write the technical proposal.
-- 🏗️ **Architecture.** I design agents, RAG and model choices that fit the budget and the data.
-- 🔌 **Integrations.** I connect AI to the CRM, email and tools a business already uses.
-- 🧪 **Prototypes.** I build a working version fast, so people react to something real.
+- 📝 **Proposal.** I scope the project with the client and write the technical proposal.
+- 🧪 **Prototype.** I build a working version fast, so people react to something real.
 - 📏 **Evals.** I turn "it works" into a score on thousands of real user questions before release.
-- 📈 **Pilots.** I set success metrics with the client and check them after launch.
 - 🚀 **Rollout.** I take the system to production with the engineers and train the client's staff.
 
 ## 🧰 Tech stack
