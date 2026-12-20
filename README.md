@@ -23,6 +23,7 @@ I'm an AI Solutions Architect with 5+ years of client AI delivery. I turn a busi
 - 🧑‍💻 **Copilots.** I put an assistant inside the tools that sales managers and lawyers already use.
 - 🔌 **Automation.** I connect AI to the CRM and email, so routine requests close without a person.
 - 🎛️ **Fine-tuning.** I pick a small open-weight model when the data has to stay private.
+- ⌨️ **Coding agents.** I bring coding agents into a team's daily engineering work.
 - 📈 **Predictive ML.** I use forecasting and classification where a classic model beats an LLM.
 - 🎙️ **Voice.** I build assistants that transcribe meetings and answer questions about them.
 
@@ -38,18 +39,19 @@ I'm an AI Solutions Architect with 5+ years of client AI delivery. I turn a busi
 
 | Area | Stack |
 |---|---|
+| **Cloud and DevOps** | Azure, AWS, GCP, Docker, CI/CD, Kubernetes, Terraform, GitHub Actions, Linux, uv, Ruff, pytest |
 | **LLM agents** | Prompt Engineering, Tool Calling, Agentic Workflows, LangChain, LangGraph, MCP, Multi-Agent Systems, Context Engineering, LlamaIndex, CrewAI, OpenAI Agents SDK, Claude Agent SDK, Google ADK, A2A, Structured Outputs, Harness Engineering, DSPy, AutoGen |
-| **LLM APIs** | Anthropic API, OpenAI API, Hugging Face, AWS Bedrock, Vertex AI, OpenRouter |
+| **LLM APIs and platforms** | Anthropic API, OpenAI API, Microsoft Copilot Studio, Amazon Bedrock, Vertex AI, Amazon SageMaker, Hugging Face, OpenRouter |
+| **Integration and automation** | System Integration, REST APIs, CRM Integration, Salesforce, n8n, Zapier, Human-in-the-Loop |
 | **RAG and search** | Reranking, Vector Databases, Embeddings, Hybrid Search, Semantic Search, Pinecone, Weaviate, pgvector, Qdrant, FAISS, Chroma, Elasticsearch, GraphRAG, Knowledge Graphs, Neo4j |
 | **Evals and observability** | LLM-as-a-Judge, LLM Evals, Model Monitoring, Benchmarking, Eval-Driven Development, Golden Datasets, ragas, DeepEval, Promptfoo, LangSmith, Braintrust, Human Annotation, Label Studio, Langfuse, OpenTelemetry, Grafana |
-| **AI safety and privacy** | Guardrails, Responsible AI, Data Privacy, Prompt Injection Defense, Red Teaming |
+| **AI safety and governance** | AI Governance and Compliance, Security and Access Control, Responsible AI, Guardrails, Data Privacy, Prompt Injection Defense, Red Teaming |
 | **Fine-tuning** | PyTorch, SFT, Transformers, Multimodal LLMs, Reinforcement Learning, Distillation, TRL, PEFT, LoRA, DPO, RLHF, Synthetic Data, Axolotl, Small Language Models |
 | **Inference** | Model Serving, GPU, Quantization, vLLM, CUDA, SGLang, bitsandbytes, TensorRT, Triton, ONNX |
 | **ML and experiments** | A/B Testing, TensorFlow, Deep Learning, Feature Engineering, Statistics, Computer Vision, NLP, scikit-learn, pandas, Time Series, XGBoost, Statistical Hypothesis Testing, CatBoost, NumPy, Optuna, OpenCV |
 | **MLOps** | Model Deployment, MLflow, ClearML, Weights & Biases, DVC, Hydra |
-| **Data engineering** | Data Pipelines, Spark, Databricks, Apache Airflow, Kafka |
-| **Software engineering** | Python, Back-End Development, SQL, REST APIs, TypeScript, System Design, Distributed Systems, Full-Stack Development, C++, Microservices, Agile, JavaScript, FastAPI, React, PostgreSQL, Pydantic, Redis, Next.js |
-| **Cloud and DevOps** | AWS, CI/CD, Azure, Docker, GCP, Kubernetes, Terraform, GitHub Actions, Linux, uv, Ruff, pytest |
+| **Data engineering** | Data Pipelines, Databricks, Snowflake, Spark, Apache Airflow, Kafka |
+| **Software engineering** | Python, SQL, TypeScript, Back-End Development, System Design, Distributed Systems, Full-Stack Development, C++, Microservices, Agile, JavaScript, FastAPI, React, PostgreSQL, Pydantic, Redis, Next.js |
 | **AI coding** | Claude Code, GitHub Copilot, Cursor, Codex |
 
 ## 🛠️ Open-source projects
