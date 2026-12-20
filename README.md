@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-    <img src="./assets/header-light.svg" alt="Gregory Matsnev, AI Solutions Architect. From business process to AI in production: 5+ years with clients, 30+ client projects, 93% of them in production, thousands of users, terabytes of data." width="100%">
+    <img src="./assets/header-light.svg" alt="Gregory Matsnev, AI Solutions Architect. From business process to AI in production: 5+ years with clients, 30+ client projects, thousands of users, terabytes of data." width="100%">
   </picture>
 </p>
 
