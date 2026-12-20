@@ -14,17 +14,18 @@
 
 ## 👋 About me
 
-I'm an AI Solutions Architect with 5+ years of client AI delivery. I turn a business process into a working AI system: I find out what the business needs, design the agents, search and integrations, build a prototype, agree on the evals that decide whether it works, and hand it to engineers for rollout. The systems I've delivered serve thousands of users and search terabytes of data.
+I'm an AI Solutions Architect with 5+ years of client-facing AI delivery. I turn a business process into an AI system in production: I run discovery with the client, design the agents, search and integrations, build a prototype, agree on the evals and success metrics that decide whether it works, and roll it out with the engineers. I have owned tens of client projects this way, and more than 90% of them reached production.
 
 ## ⚙️ What I do
 
 - 🧭 **Discovery.** I map how a team works today and where AI saves real time or money.
+- 📝 **Proposals.** I scope the project with the client and write the technical proposal.
 - 🏗️ **Architecture.** I design agents, RAG and model choices that fit the budget and the data.
 - 🔌 **Integrations.** I connect AI to the CRM, email and tools a business already uses.
 - 🧪 **Prototypes.** I build a working version fast, so people react to something real.
 - 📏 **Evals.** I turn "it works" into a score on thousands of real user questions before release.
 - 📈 **Pilots.** I set success metrics with the client and check them after launch.
-- 🤝 **Hand-off.** I give engineers a design and a test suite they can build and ship against.
+- 🚀 **Rollout.** I take the system to production with the engineers and train the client's staff.
 
 ## 🧰 Tech stack
 
