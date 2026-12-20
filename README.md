@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-    <img src="./assets/header-light.svg" alt="Gregory Matsnev, AI Engineer. LLM agents, multi-agent systems and RAG at scale: 5+ years, thousands of users, terabytes of data, eval-gated releases." width="100%">
+    <img src="./assets/header-light.svg" alt="Gregory Matsnev, AI Solutions Architect. From business requirements to LLM agents in production: 5+ years, thousands of users, terabytes of data, eval-gated releases." width="100%">
   </picture>
 </p>
 
@@ -14,17 +14,17 @@
 
 ## 👋 About me
 
-I'm an AI Engineer with 5+ years of commercial experience in LLM products. I build LLM agents and multi-agent systems that serve thousands of users, and RAG over terabytes of data. I own the full cycle, from requirements and dataset curation to fine-tuning, systematic evals and production rollout with observability and CI/CD.
+I'm an AI Solutions Architect with 5+ years of client AI delivery. I turn a business process into a working AI system: I find out what the business needs, design the agents, search and integrations, build a prototype, agree on the evals that decide whether it works, and hand it to engineers for rollout. The systems I've delivered serve thousands of users and search terabytes of data.
 
 ## ⚙️ What I do
 
-- 🤖 **Agents.** I design agents that plan, call tools and hand work to each other.
-- 📚 **RAG.** I build search that finds the right passage among millions of documents.
-- 📏 **Evals.** I score every change on thousands of real user questions before release.
-- 🔭 **Observability.** I trace every agent step, so a failure leads straight to its cause.
-- 📊 **Experiments.** I test every product change on a share of users before all of them get it.
-- 🧪 **Fine-tuning.** I train smaller open-weight models when an API model is too slow or costly.
-- 🛡️ **Safety.** I attack my own agents before launch and close the holes I find.
+- 🧭 **Discovery.** I map how a team works today and where AI saves real time or money.
+- 🏗️ **Architecture.** I design agents, RAG and model choices that fit the budget and the data.
+- 🔌 **Integrations.** I connect AI to the CRM, email and tools a business already uses.
+- 🧪 **Prototypes.** I build a working version fast, so people react to something real.
+- 📏 **Evals.** I turn "it works" into a score on thousands of real user questions before release.
+- 📈 **Pilots.** I set success metrics with the client and check them after launch.
+- 🤝 **Hand-off.** I give engineers a design and a test suite they can build and ship against.
 
 ## 🧰 Tech stack
 
