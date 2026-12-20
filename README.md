@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-    <img src="./assets/header-light.svg" alt="Gregory Matsnev, AI Solutions Architect. From business process to AI in production: 5+ years with clients, 34 client projects, 93% of them in production, thousands of users, terabytes of data." width="100%">
+    <img src="./assets/header-light.svg" alt="Gregory Matsnev, AI Solutions Architect. From business process to AI in production: 5+ years with clients, 30+ client projects, 93% of them in production, thousands of users, terabytes of data." width="100%">
   </picture>
 </p>
 
@@ -14,7 +14,7 @@
 
 ## 👋 About me
 
-I'm an AI Solutions Architect with 5+ years of client AI delivery. I turn a business process into an AI system in production, from discovery and the technical proposal to solution design, a pilot and rollout. I have owned 34 client projects this way, and 93% of them reached production.
+I'm an AI Solutions Architect with 5+ years of client AI delivery. I turn a business process into an AI system in production, from discovery and the technical proposal to solution design, a pilot and rollout. I have owned 30+ client projects this way, and 93% of them reached production.
 
 ## 🧩 What I design
 
