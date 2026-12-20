@@ -148,7 +148,7 @@ I'm an AI Solutions Architect with 5+ years of client AI delivery. I turn a busi
     <td><a href="https://github.com/AGI-in-2024/llm_coding_challenge"><img src="./assets/chips/code.svg" alt="Code"></a> <a href="https://drive.google.com/file/d/12yMFQXzp_wukbWQN1I59NB6knd0BkQVs/view?usp=sharing"><img src="./assets/chips/certificate.svg" alt="Certificate"></a></td>
   </tr>
   <tr>
-    <td><b>Digital Breakthrough 2024, National Final</b></td>
+    <td><b>Digital Breakthrough 2024, National Finals</b></td>
     <td>🥇&nbsp;1st</td>
     <td>A video tagging system for editors</td>
     <td><a href="https://github.com/AGI-in-2024/AI-Video-Analysis"><img src="./assets/chips/code.svg" alt="Code"></a> <a href="https://drive.google.com/file/d/1lBvni3fFfGRgwPtrkvDX31CRQNJIVUuD/view?usp=sharing"><img src="./assets/chips/certificate.svg" alt="Certificate"></a></td>
@@ -172,7 +172,7 @@ I'm an AI Solutions Architect with 5+ years of client AI delivery. I turn a busi
     <td><a href="https://github.com/AlexStr94/finodays"><img src="./assets/chips/code.svg" alt="Code"></a> <a href="https://drive.google.com/file/d/1JpEtCO2Jpou1cQzICTJ2cX31l5Irrdzc/view?usp=sharing"><img src="./assets/chips/certificate.svg" alt="Certificate"></a></td>
   </tr>
   <tr>
-    <td><b>Digital Breakthrough 2023, South Federal District</b></td>
+    <td><b>Digital Breakthrough 2023, Southern Federal District</b></td>
     <td>🥇&nbsp;1st</td>
     <td>A forecaster of macro-financial model parameters</td>
     <td><a href="https://drive.google.com/file/d/1CkjEtedA5DT1NeSmxuGtiAhXybYbVfaL/view?usp=sharing"><img src="./assets/chips/certificate.svg" alt="Certificate"></a></td>
