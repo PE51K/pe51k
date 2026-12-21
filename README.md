@@ -39,20 +39,20 @@ I'm an AI Solutions Architect with 5+ years of client AI delivery. I turn a busi
 
 | Area | Stack |
 |---|---|
-| **Cloud and DevOps** | Azure, AWS, GCP, Docker, CI/CD, Kubernetes, Terraform, GitHub Actions, Linux, uv, Ruff, pytest |
-| **LLM agents** | Prompt Engineering, Tool Calling, Agentic Workflows, LangChain, LangGraph, MCP, Multi-Agent Systems, Context Engineering, LlamaIndex, CrewAI, OpenAI Agents SDK, Claude Agent SDK, Google ADK, A2A, Structured Outputs, Harness Engineering, DSPy, AutoGen |
-| **LLM APIs and platforms** | Anthropic API, OpenAI API, Microsoft Copilot Studio, Amazon Bedrock, Vertex AI, Amazon SageMaker, Hugging Face, OpenRouter |
-| **Integration and automation** | System Integration, REST APIs, CRM Integration, Salesforce, n8n, Zapier, Human-in-the-Loop |
-| **RAG and search** | Reranking, Vector Databases, Embeddings, Hybrid Search, Semantic Search, Pinecone, Weaviate, pgvector, Qdrant, FAISS, Chroma, Elasticsearch, GraphRAG, Knowledge Graphs, Neo4j |
-| **Evals and observability** | LLM-as-a-Judge, LLM Evals, Model Monitoring, Benchmarking, Eval-Driven Development, Golden Datasets, ragas, DeepEval, Promptfoo, LangSmith, Braintrust, Human Annotation, Label Studio, Langfuse, OpenTelemetry, Grafana |
-| **AI safety and governance** | AI Governance and Compliance, Security and Access Control, Responsible AI, Guardrails, Data Privacy, Prompt Injection Defense, Red Teaming |
-| **Fine-tuning** | PyTorch, SFT, Transformers, Multimodal LLMs, Reinforcement Learning, Distillation, TRL, PEFT, LoRA, DPO, RLHF, Synthetic Data, Axolotl, Small Language Models |
-| **Inference** | Model Serving, GPU, Quantization, vLLM, CUDA, SGLang, bitsandbytes, TensorRT, Triton, ONNX |
-| **ML and experiments** | A/B Testing, TensorFlow, Deep Learning, Feature Engineering, Statistics, Computer Vision, NLP, scikit-learn, pandas, Time Series, XGBoost, Statistical Hypothesis Testing, CatBoost, NumPy, Optuna, OpenCV |
-| **MLOps** | Model Deployment, MLflow, ClearML, Weights & Biases, DVC, Hydra |
-| **Data engineering** | Data Pipelines, Databricks, Snowflake, Spark, Apache Airflow, Kafka |
-| **Software engineering** | Python, SQL, TypeScript, Back-End Development, System Design, Distributed Systems, Full-Stack Development, C++, Microservices, Agile, JavaScript, FastAPI, React, PostgreSQL, Pydantic, Redis, Next.js |
-| **AI coding** | Claude Code, GitHub Copilot, Cursor, Codex |
+| **Cloud and DevOps** | Azure, AWS, GCP, CI/CD, Docker, Kubernetes, Terraform, GitHub, Linux, Git, GitHub Actions, uv, Ruff, pytest |
+| **LLM agents** | Agentic Workflows, Tool Calling, MCP, Prompt Engineering, Multi-Agent Systems, LangChain, LangGraph, Context Engineering, LlamaIndex, AutoGen, CrewAI, Structured Outputs, A2A, Google ADK, Harness Engineering, OpenAI Agents SDK, DSPy, Claude Agent SDK |
+| **LLM APIs and platforms** | OpenAI API, Anthropic API, Amazon Bedrock, Azure AI Foundry, Vertex AI, Amazon SageMaker, Microsoft Copilot Studio, Microsoft Copilot, Hugging Face, OpenRouter |
+| **Integration and automation** | System Integration, Business Process Automation, REST APIs, Human-in-the-Loop, Salesforce, n8n, Zapier, CRM Integration |
+| **RAG and search** | Vector Databases, Embeddings, Hybrid Search, Semantic Search, Knowledge Graphs, Elasticsearch, Pinecone, Reranking, pgvector, Neo4j, Weaviate, Qdrant, FAISS, Chroma, GraphRAG |
+| **Evals and observability** | LLM Evals, Model Monitoring, Benchmarking, LangSmith, OpenTelemetry, LLM-as-a-Judge, Grafana, Prometheus, Langfuse, Golden Datasets, ragas, DeepEval, Braintrust, Human Annotation, Eval-Driven Development, Promptfoo, Label Studio |
+| **AI safety and governance** | Security and Access Control, AI Governance and Compliance, Guardrails, Responsible AI, Data Privacy, Prompt Injection Defense, Red Teaming |
+| **Fine-tuning** | PyTorch, SFT, Transformers, Multimodal LLMs, Reinforcement Learning, PEFT, LoRA, Distillation, Synthetic Data, RLHF, TRL, DPO, Axolotl, Small Language Models |
+| **Inference** | GPU, Model Serving, Quantization, vLLM, TensorRT, Triton, CUDA, ONNX, SGLang, bitsandbytes |
+| **ML and experiments** | TensorFlow, Deep Learning, scikit-learn, Time Series, Feature Engineering, NLP, Statistics, Statistical Hypothesis Testing, Computer Vision, pandas, NumPy, A/B Testing, XGBoost, OpenCV, Optuna, CatBoost |
+| **MLOps** | LLMOps, MLflow, Model Deployment, Weights & Biases, ClearML, DVC, Hydra |
+| **Data engineering** | Data Pipelines, Data Governance, Databricks, Snowflake, Data Modeling, Data Visualization, Spark, Kafka, Apache Airflow |
+| **Software engineering** | Python, SQL, Distributed Systems, Microservices, TypeScript, JavaScript, Back-End Development, System Design, Agile, Full-Stack Development, PostgreSQL, React, C++, FastAPI, Node.js, Pydantic, Redis, Next.js |
+| **AI coding** | Claude Code, Cursor, GitHub Copilot, Codex |
 
 ## 🛠️ Open-source projects
 
