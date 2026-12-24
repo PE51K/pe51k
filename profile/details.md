@@ -10,7 +10,7 @@ The fields that GitHub shows beside the profile page.
 
 - **Name:** Gregory Matsnev
 - **Pronouns:** he/him
-- **Bio:** Solutions Architect @allseeteam. I take AI agents, multi-agent systems and RAG from technical discovery to production. LLM agent researcher
+- **Bio:** Solutions Architect @allseeteam. AI agents, RAG and copilots from client discovery to production. LLM agent researcher
 - **Company:** @allseeteam
 - **Location:** Belgrade, Serbia
 - **Display current local time:** yes
