@@ -118,55 +118,55 @@ Client code stays private, so I describe those systems below and link the code I
   </tr>
   <tr>
     <td><b>"Working Title" Hackathon 2025</b></td>
-    <td>🥉&nbsp;3rd</td>
+    <td>3rd</td>
     <td>A generator that shows what working at a company feels like, for HeadHunter</td>
     <td><a href="https://github.com/bukhanka/hruhruhru"><img src="./assets/chips/code.svg" alt="Code"></a> <a href="https://drive.google.com/file/d/1P3zbw5J3otgPf4enr0L1IstLkWI2LJkw/view?usp=sharing"><img src="./assets/chips/certificate.svg" alt="Certificate"></a></td>
   </tr>
   <tr>
     <td><b>Digital Transformation Leaders 2025</b></td>
-    <td>🥉&nbsp;3rd</td>
+    <td>3rd</td>
     <td>An LLM agent for building data pipelines, for the Moscow Government</td>
     <td><a href="https://github.com/PE51K/lct-hack-2025"><img src="./assets/chips/code.svg" alt="Code"></a> <a href="https://drive.google.com/file/d/1pmEuRKfoVlcCeuAwX-DAJsn0ru5dAn3D/view?usp=sharing"><img src="./assets/chips/certificate.svg" alt="Certificate"></a></td>
   </tr>
   <tr>
     <td><b>AI Product Hack 2025</b></td>
-    <td>🥇&nbsp;1st</td>
+    <td>1st</td>
     <td>An AI career coach, for Yandex</td>
     <td><a href="https://github.com/denisalpino/AITHachathon"><img src="./assets/chips/code.svg" alt="Code"></a> <a href="https://drive.google.com/file/d/19cAOVOapiwOCh_LU5l_WOXew-tOJexnI/view?usp=sharing"><img src="./assets/chips/certificate.svg" alt="Certificate"></a></td>
   </tr>
   <tr>
     <td><b>LLM Coding Challenge 2025</b></td>
-    <td>🥈&nbsp;2nd</td>
+    <td>2nd</td>
     <td>A generator of reports on developers' code quality, for AlfaStrakhovanie</td>
     <td><a href="https://github.com/AGI-in-2024/llm_coding_challenge"><img src="./assets/chips/code.svg" alt="Code"></a> <a href="https://drive.google.com/file/d/12yMFQXzp_wukbWQN1I59NB6knd0BkQVs/view?usp=sharing"><img src="./assets/chips/certificate.svg" alt="Certificate"></a></td>
   </tr>
   <tr>
     <td><b>Digital Breakthrough 2024, National Finals</b></td>
-    <td>🥇&nbsp;1st</td>
+    <td>1st</td>
     <td>Automatic tagging of video content, for Gazprom-Media</td>
     <td><a href="https://github.com/AGI-in-2024/AI-Video-Analysis"><img src="./assets/chips/code.svg" alt="Code"></a> <a href="https://drive.google.com/file/d/1lBvni3fFfGRgwPtrkvDX31CRQNJIVUuD/view?usp=sharing"><img src="./assets/chips/certificate.svg" alt="Certificate"></a></td>
   </tr>
   <tr>
     <td><b>AI Product Hack 2024</b></td>
-    <td>🥇&nbsp;1st</td>
+    <td>1st</td>
     <td>Generation of online store product cards, for Citilink</td>
     <td><a href="https://github.com/PE51K/ai-product-hack-2024"><img src="./assets/chips/code.svg" alt="Code"></a> <a href="https://drive.google.com/file/d/1F20WtVBBl6RCzszugy_UtO-bhDV0XY1k/view?usp=sharing"><img src="./assets/chips/certificate.svg" alt="Certificate"></a></td>
   </tr>
   <tr>
     <td><b>AI Generative Product Hack 2023</b></td>
-    <td>🥇&nbsp;1st in&nbsp;case</td>
+    <td>1st in&nbsp;case</td>
     <td>LLM analysis of advertising campaigns, for Binnopharm Group</td>
     <td><a href="https://drive.google.com/file/d/1Y6OgeLA4RfYE2LQRlDv9Jttaa8zZj4QV/view?usp=sharing"><img src="./assets/chips/certificate.svg" alt="Certificate"></a></td>
   </tr>
   <tr>
     <td><b>FINOdays 2023</b></td>
-    <td>🥇&nbsp;1st in&nbsp;case</td>
+    <td>1st in&nbsp;case</td>
     <td>Personalized cashback in a loyalty system, for Center-Invest Bank</td>
     <td><a href="https://github.com/AlexStr94/finodays"><img src="./assets/chips/code.svg" alt="Code"></a> <a href="https://drive.google.com/file/d/1JpEtCO2Jpou1cQzICTJ2cX31l5Irrdzc/view?usp=sharing"><img src="./assets/chips/certificate.svg" alt="Certificate"></a></td>
   </tr>
   <tr>
     <td><b>Digital Breakthrough 2023, Southern Federal District</b></td>
-    <td>🥇&nbsp;1st</td>
+    <td>1st</td>
     <td>Prediction of macro-financial model parameters, for the Central Bank of Russia</td>
     <td><a href="https://drive.google.com/file/d/1CkjEtedA5DT1NeSmxuGtiAhXybYbVfaL/view?usp=sharing"><img src="./assets/chips/certificate.svg" alt="Certificate"></a></td>
   </tr>
