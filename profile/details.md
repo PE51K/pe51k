@@ -20,7 +20,7 @@ The fields that GitHub shows beside the profile page.
 - **Social account 2:** https://t.me/gregory1m
 - **Social account 3:** https://wa.me/19406026989
 - **Social account 4:** https://huggingface.co/PE51K
-- **Status:** 🤝 Open to Solutions Architect roles
+- **Status:** 🤝 Open to collab
 - **Available for hire:** yes
 
 ## Profile settings

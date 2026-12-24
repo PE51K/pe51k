@@ -16,8 +16,6 @@
 
 I'm a Solutions Architect at [AllSee](https://en.allsee.team), an AI consulting and development company. For 5+ years I have turned clients' business needs into AI agents, multi-agent systems and RAG in production. I own a client project end to end, from pre-sales and technical discovery to solution architecture, proof of concept, integrations and production deployment. In every project I stay hands-on: I build the prototypes and demos and write production code in Python. Of the 30+ projects I owned, 93% are in production.
 
-I'm open to Solutions Architect, Solutions Engineer and Applied AI Architect roles, remote or on-site with relocation.
-
 ## Client systems in production
 
 | System | In production |
