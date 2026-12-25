@@ -16,7 +16,7 @@
 
 I'm a Solutions Architect at [AllSee](https://en.allsee.team) with 5+ years of client AI delivery. I turn a business process into an AI system in production, from technical discovery and the proposal to solution design, a pilot and rollout. I have owned 30+ client projects this way, and 93% of them reached production. In each one I stay hands-on: I build the prototype and write production code in Python.
 
-Client code stays private, so I describe those systems below and link the code I can show. Write to me at g.matsnev.ai@gmail.com.
+Write to me at g.matsnev.ai@gmail.com.
 
 ## Client systems in production
 
@@ -107,7 +107,7 @@ Client code stays private, so I describe those systems below and link the code I
 
 ## Hackathons
 
-9 prizes, 6 of them first places. A company set each case.
+9 prizes, 6 of them first places.
 
 <table>
   <tr>

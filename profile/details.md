@@ -1,7 +1,5 @@
 # Profile details
 
-The fields that GitHub shows beside the profile page.
-
 ## Profile photo
 
 ![Profile photo](profile-photo.png)
@@ -29,8 +27,6 @@ The fields that GitHub shows beside the profile page.
 - **Achievements:** shown
 
 ## Pinned repositories
-
-Each pin shows the name, the description, the language, the stars and the forks.
 
 1. **allseeteam/allsee-info-bot:** An AI agent for company knowledge base Q&A: RAG on LangGraph with tool calling and vector search, in Telegram
 2. **PE51K/udcs-in-llm-agents:** Code of the paper "Uncertainty Decomposition for Clarification Seeking in LLM Agents": a prompt-based method and two benchmarks
