@@ -13,11 +13,11 @@
 - **Location:** Belgrade, Serbia
 - **Display current local time:** yes
 - **Public email:** g.matsnev.ai@gmail.com
-- **Website:** https://scholar.google.com/citations?user=-nwix9gAAAAJ
-- **Social account 1:** https://www.linkedin.com/in/gregory-matsnev-ai/
+- **Website:** https://www.linkedin.com/in/gregory-matsnev-ai/
+- **Social account 1:** https://wa.me/19406026989
 - **Social account 2:** https://t.me/gregory1m
-- **Social account 3:** https://wa.me/19406026989
-- **Social account 4:** https://huggingface.co/PE51K
+- **Social account 3:** https://huggingface.co/PE51K
+- **Social account 4:** https://scholar.google.com/citations?user=-nwix9gAAAAJ
 - **Status:** 🤝 Open to collab
 
 ## Profile settings
