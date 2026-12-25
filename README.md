@@ -18,19 +18,19 @@ I'm a customer-facing Solutions Architect with 5+ years of enterprise AI deliver
 
 ## What I design
 
-- LLM applications built on agents and multi-agent systems that plan their work and call tools
-- RAG that finds the right passage among millions of documents
-- AI platforms that put model serving behind one API with access control and monitoring
-- Data platforms and pipelines that prepare a client's documents and tables for AI
-- Document processing that turns contracts and invoices into structured data
-- Enterprise integrations with the CRM, the ERP and the company's internal tools
-- Copilots inside the tools that sales managers and lawyers already use
-- Workflow and process automation that takes routine work off a team
-- Customer support automation, where chatbots close routine requests and leave the difficult ones to people
-- Guardrails that keep an agent within its role and stop prompt injection
-- Fine-tuned models for narrow tasks, such as finding requests for proposals in incoming email
-- Coding agents in a team's daily engineering work
-- Forecasting models that show an investment fund which music catalogs to buy
+- Multi-agent systems that plan their work and call tools. One in LangGraph finds the right doctors for 2,000+ families with premature babies, and doctors confirm 94% of its referral routes.
+- LLM applications for consumers, such as an agent on OpenAI and Claude models that helps 6,000+ people choose healthy meals. A/B tests raised its order conversion by 18%.
+- RAG over 2,000,000+ legal documents, where lawyers search by meaning and by keyword, wait less than half a second and close 23.4% more consultations.
+- AI platforms that put model serving on Kubernetes behind one API with access control and monitoring. An open-weight model runs there at an eighth of the cost of the proprietary one it replaced.
+- Data platforms and pipelines in Databricks and Spark that prepare terabytes of a client's documents for AI and keep duplicates and unreadable scans out of the search.
+- Document processing that turns contracts and invoices into structured data in the ERP. It runs on-premises when security rules require it, and people check only the fields the model is unsure about.
+- Enterprise integrations that connect an agent with the CRM, the ERP and internal tools over REST APIs and MCP, so nobody copies orders between systems by hand.
+- Copilots for daily work. Sales managers write commercial proposals with one in React and win 12.7% more deals.
+- Workflow and process automation that takes routine work off a team. A fine-tuned PyTorch model finds requests for proposals in incoming sales email and saves about 5,520 hours a year.
+- Customer support automation, where a chatbot finds furniture by a customer's photo, closes 81% of requests on its own and leaves the difficult ones to people.
+- Guardrails and evals that keep an agent within its role and stop prompt injection. With both in place, support tickets about errors of the doctor referral system fell by 63%.
+- Coding agents in a team's engineering work. Claude Code, Cursor and GitHub Copilot follow the same instructions, and engineers review routine code instead of writing it.
+- Forecasting models in PyTorch that show an investment fund which music catalogs to buy. ROI of the catalogs it bought this way grew by 11.3%.
 
 ## How I deliver
 
