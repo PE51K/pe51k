@@ -62,11 +62,6 @@ I'm a Solutions Architect at [AllSee](https://en.allsee.team) with 5+ years of c
     <td><a href="https://github.com/allseeteam/yandexgpt-python"><img src="./assets/chips/code.svg" alt="Code"></a> <a href="https://pypi.org/project/yandexgpt-python/"><img src="./assets/chips/pypi.svg" alt="PyPI"></a></td>
   </tr>
   <tr>
-    <td><b><a href="https://pe51k.github.io/ai-in-dev-meetup/">Timeline of AI in software development</a></b></td>
-    <td>An interactive timeline of four paradigms of AI in development, from line completion to autonomous agents, built as the template for a meetup workshop</td>
-    <td><a href="https://github.com/PE51K/ai-in-dev-meetup"><img src="./assets/chips/code.svg" alt="Code"></a></td>
-  </tr>
-  <tr>
     <td><b>Personal CRM</b></td>
     <td>A single-user CRM with a Kanban board and a relationship graph, on FastAPI and React</td>
     <td><a href="https://github.com/PE51K/personal-crm"><img src="./assets/chips/code.svg" alt="Code"></a></td>
