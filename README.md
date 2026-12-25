@@ -14,45 +14,48 @@
 
 ## About me
 
-I'm a Solutions Architect with 5+ years of customer-facing AI delivery. I turn a business process into an AI system in production, from technical discovery and the proposal to solution design, a pilot and implementation. I have owned 30+ client projects this way, and 93% of them reached production. I work in English and Russian.
+I'm a Solutions Architect with 5+ years of customer-facing enterprise AI delivery. I turn a business process into an AI system in production, from technical discovery and the proposal to solution design, a pilot and implementation. I have owned 30+ client projects this way, and 93% of them reached production. I work with stakeholders up to C-level and lead cross-functional teams of up to 20 people, in English and Russian.
 
 ## What I design
 
 - LLM applications built on agents and multi-agent systems that plan their work and call tools
 - RAG that finds the right passage among millions of documents
-- AI platforms that serve models behind one API with access control and monitoring
+- AI platforms that put model serving behind one API with access control and monitoring
 - Data platforms and pipelines that prepare a client's documents and tables for AI
 - Document processing that turns contracts and invoices into structured data
 - Enterprise integrations with the CRM, the ERP and the company's internal tools
 - Copilots inside the tools that sales managers and lawyers already use
-- Workflow automation and customer support chatbots that close routine requests and leave the difficult ones to people
+- Workflow and process automation that takes routine work off a team
+- Customer support automation, where chatbots close routine requests and leave the difficult ones to people
+- Guardrails that keep an agent within its role and stop prompt injection
+- Fine-tuned models for narrow tasks, such as finding requests for proposals in incoming email
 - Coding agents in a team's daily engineering work
 - Forecasting models that show an investment fund which music catalogs to buy
 
 ## How I deliver
 
-1. In discovery I map how a team works today on a whiteboard and rank the use cases by business value.
-2. I scope the project with the client, weigh the trade-offs and write the technical proposal.
-3. A proof of concept comes fast, so people react to something real.
+1. Technical discovery is a workshop at the whiteboard. I map how a team works today, write down the functional requirements and help with the prioritization of use cases by business value.
+2. In pre-sales I do the scoping, weigh the trade-offs and write a proposal with the business case, the KPIs and the expected ROI.
+3. A demo of the proof of concept comes fast, so people react to something real.
 4. Evals turn "it works" into a score on thousands of user questions before release.
-5. I take the system to production with the software engineering team, train the client's staff, and their product feedback influences the next release.
+5. I run the project in agile sprints on a shared product roadmap and take the system to production with the software engineering team.
+6. After launch I hold training sessions and support the change management. The client's product feedback influences the next release.
 
 ## Skills and tech stack
 
 | Area | Stack |
 |---|---|
-| Consulting and pre-sales | Pre-Sales, Stakeholder Management, Executive Communication, Requirements Gathering, Scoping, Workshops, Demos, Presentations, Storytelling, Relationship Building, Partnerships, Go-to-Market, Competitive Positioning |
-| Adoption and customer success | AI Strategy, AI Adoption, Technical Enablement, Training Sessions, Change Management, Trusted Advisor, Customer Success, Customer Experience, User Experience, Thought Leadership |
-| Solution architecture | Technical Architecture, Enterprise Architecture, Reference Architectures, Architecture Standards, Cloud Architecture, Data Architecture, Enterprise Applications, Enterprise AI, SaaS, On-Premises, Real-Time Systems, Scalability, Reliability, Latency, Security, Legacy Modernization, Cloud Migration, Cost Optimization |
-| Delivery | Project Management, Product Management, Technical Leadership, Team Leadership, Cross-Functional Collaboration, Agile, Risk Management, Functional Requirements, Design Documents, Product Roadmap, Prioritization, Prototypes, Production Deployment, Solution Delivery, Technical Documentation, Problem-Solving, KPIs, ROI |
-| Cloud platforms and DevOps | Azure, AWS, GCP, CI/CD, Kubernetes, Containers, Infrastructure as Code, Terraform, Docker, GitHub |
-| Software development | Python, SQL, REST APIs, SDKs, JavaScript, TypeScript, Java, Backend, Microservices, Event-Driven Architecture, Distributed Systems, Performance Optimization, Code Review, Automated Testing, Logging, Debugging, Troubleshooting |
-| Agentic AI | Agent Orchestration, Agentic Workflows, Process Automation, Prompt Engineering, MCP, Guardrails, Tool Calling, Human-in-the-Loop, Multi-Agent Systems, LangChain, LangGraph |
-| Generative AI platforms | LLM APIs, OpenAI, Anthropic Claude, Amazon Bedrock, Microsoft Copilot, Copilot Studio, Power Platform, Azure OpenAI |
-| RAG and search | RAG, Information Retrieval, Vector Databases, Embeddings, Semantic Search, Grounding |
-| Data engineering and integration | Data Pipelines, Data Analysis, CRM, Databricks, Salesforce, Data Modeling, Snowflake, ERP, Microsoft 365, Spark, ServiceNow, Data Quality, Big Data, Dashboards |
-| Evals and governance | AI Governance, Compliance in Regulated Industries, HIPAA, Observability, Auditability, Cybersecurity, Data Privacy, Evals, Responsible AI, Data Governance |
-| Machine learning | MLOps, Data Science, Experimentation, Fine-Tuning, Inference, GPU, PyTorch |
+| Consulting and delivery | Consulting, Pre-Sales, Go-to-Market, Stakeholder Management, Requirements Gathering, Presentations, Prototypes, Technical Leadership, Project Management, Risk Management, Technical Documentation, Production Deployment, Solution Delivery, AI Strategy, AI Adoption, Technical Enablement, Customer Success |
+| Solution architecture | Solution Design, Technical Architecture, Enterprise Architecture, Reference Architectures, Architecture Standards, Cloud Architecture, Data Architecture, Integration Patterns, SaaS, On-Premises, Security, Scalability, Reliability, Cost Optimization, Legacy Modernization, Cloud Migration |
+| Agentic AI | Agent Orchestration, Agentic Workflows, Tool Calling, MCP, Human-in-the-Loop, Prompt Engineering, LangChain, LangGraph |
+| Generative AI platforms | LLM APIs, OpenAI, Azure OpenAI, Azure AI Foundry, Anthropic Claude, Amazon Bedrock, Gemini, Microsoft Copilot, Copilot Studio |
+| RAG and search | Information Retrieval, Vector Databases, Embeddings, Semantic Search |
+| Evals and governance | AI Governance, Responsible AI, Observability, Compliance in Regulated Industries, Auditability, Cybersecurity, Data Privacy, Data Governance, Identity and Access |
+| Data engineering | SQL, PostgreSQL, Oracle, Databricks, Snowflake, Spark, Microsoft Fabric, Power BI, Data Modeling, Data Quality, Data Analysis, Big Data |
+| Enterprise software | Salesforce, SAP, ServiceNow, Microsoft 365, Power Platform, Low-Code, Entra |
+| Software development | Python, JavaScript, TypeScript, Java, C#, Node.js, React, REST APIs, Webhooks, SDKs, Backend, Microservices, Event-Driven Architecture, Distributed Systems, Real-Time Systems, Performance Optimization, Code Review, Automated Testing, Troubleshooting |
+| Cloud platforms and DevOps | Azure, AWS, GCP, Kubernetes, Docker, Terraform, Infrastructure as Code, CI/CD, Containers, Linux, Git, GitHub |
+| Machine learning | MLOps, Data Science, Inference, Latency, Experimentation, Fine-Tuning, GPU, PyTorch, TensorFlow, SageMaker |
 | AI coding | Claude Code, GitHub Copilot, Cursor |
 
 ## Open-source projects
@@ -62,14 +65,13 @@ I'm a Solutions Architect with 5+ years of customer-facing AI delivery. I turn a
 | BotLLM | A Telegram RAG agent that answers questions about a company's services | <a href="https://github.com/allseeteam/allsee-info-bot"><img src="./assets/chips/code.svg" alt="Code"></a> |
 | YandexGPT Python SDK | An async Python client for the YandexGPT API | <a href="https://github.com/allseeteam/yandexgpt-python"><img src="./assets/chips/code.svg" alt="Code"></a> <a href="https://pypi.org/project/yandexgpt-python/"><img src="./assets/chips/pypi.svg" alt="PyPI"></a> |
 | AI Secretary | A Telegram assistant that transcribes and summarizes meetings | <a href="https://github.com/allseeteam/ai-secretary"><img src="./assets/chips/code.svg" alt="Code"></a> |
-| Personal CRM | A personal CRM with a Kanban board and a relationship graph | <a href="https://github.com/PE51K/personal-crm"><img src="./assets/chips/code.svg" alt="Code"></a> |
 
 ## Research
 
 | Research | Description | Type | &#8199;&#8199;&#8199;&#8199;&#8199;&#8199;Links&#8199;&#8199;&#8199;&#8199;&#8199;&#8199; |
 |---|---|---|---|
 | Uncertainty Decomposition for Clarification Seeking in LLM Agents | A prompt-based method and two benchmarks for LLM agents that ask for clarification on an underspecified task instead of guessing | Paper, 2026 | <a href="https://arxiv.org/abs/2606.19559"><img src="./assets/chips/arxiv.svg" alt="arXiv"></a> <a href="https://github.com/PE51K/udcs-in-llm-agents"><img src="./assets/chips/code.svg" alt="Code"></a> |
-| Environment Synthesis and Reinforcement Learning for Interactive and Proactive LLM Agents | Generated environments and reinforcement learning for evaluating and improving LLM agents that ask questions, hand off tasks and offer help | Research project |  |
+| Environment Synthesis and Reinforcement Learning for Interactive and Proactive LLM Agents | Generated simulation environments and reinforcement learning for evaluating and improving LLM agents that ask questions, hand off tasks and offer help | Research project |  |
 | Uncertainty Estimation in Vision-Language-Action Models for Robotics | Controlled tests for comparing uncertainty estimation methods in vision-language-action models by the situations each one detects | Research project |  |
 | Multimodal Large Language Models with Direct Voice Input and Output | An end-to-end voice LLM with direct voice input and output, trained for Russian-Chinese conversations | Bachelor's thesis, 2025 | <a href="https://github.com/PE51K/ru-zh-moshi"><img src="./assets/chips/code.svg" alt="Code"></a> |
 
