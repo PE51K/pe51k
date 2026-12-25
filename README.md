@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-    <img src="./assets/header-light.svg" alt="Gregory Matsnev, AI Solutions Architect. From business process to AI in production: 5+ years with clients, 30+ client projects, thousands of users, terabytes of data." width="100%">
+    <img src="./assets/header-light.svg" alt="[banner text]" width="100%">
   </picture>
 </p>
 
@@ -14,45 +14,46 @@
 
 ## 👋 About me
 
-I'm an AI Solutions Architect with 5+ years of client AI delivery. I turn a business process into an AI system in production, from discovery and the technical proposal to solution design, a pilot and rollout. I have owned 30+ client projects this way, and 93% of them reached production.
+[sentence, 12 words] [sentence, 24 words] [sentence, 14 words]
 
 ## 🧩 What I design
 
-- 🤖 **Agents.** I design agents that plan, call tools and hand work to each other.
-- 📚 **RAG.** I build search that finds the right passage among millions of documents.
-- 🧑‍💻 **Copilots.** I put an assistant inside the tools that sales managers and lawyers already use.
-- 🔌 **Automation.** I connect AI to the CRM and email, so routine requests close without a person.
-- 🎛️ **Fine-tuning.** I pick a small open-weight model when the data has to stay private.
-- ⌨️ **Coding agents.** I bring coding agents into a team's daily engineering work.
-- 📈 **Predictive ML.** I use forecasting and classification where a classic model beats an LLM.
-- 🎙️ **Voice.** I build assistants that transcribe meetings and answer questions about them.
+- 🤖 **[label]** [sentence, 13 words]
+- 📚 **[label]** [sentence, 12 words]
+- 🧑‍💻 **[label]** [sentence, 14 words]
+- 🔌 **[label]** [sentence, 15 words]
+- 🎛️ **[label]** [sentence, 13 words]
+- ⌨️ **[label]** [sentence, 10 words]
+- 📈 **[label]** [sentence, 12 words]
+- 🎙️ **[label]** [sentence, 11 words]
 
 ## ⚙️ How I deliver
 
-- 🧭 **Discovery.** I map how a team works today and where AI saves real time or money.
-- 📝 **Proposal.** I scope the project with the client and write the technical proposal.
-- 🧪 **Prototype.** I build a working version fast, so people react to something real.
-- 📏 **Evals.** I turn "it works" into a score on thousands of real user questions before release.
-- 🚀 **Rollout.** I take the system to production with the engineers and train the client's staff.
+- 🧭 **[label]** [sentence, 15 words]
+- 📝 **[label]** [sentence, 12 words]
+- 🧪 **[label]** [sentence, 12 words]
+- 📏 **[label]** [sentence, 15 words]
+- 🚀 **[label]** [sentence, 14 words]
 
 ## 🧰 Tech stack
 
 | Area | Stack |
 |---|---|
-| **Cloud and DevOps** | Azure, AWS, GCP, CI/CD, Docker, Kubernetes, Terraform, GitHub, Linux, Git, GitHub Actions, uv, Ruff, pytest |
-| **LLM agents** | Agentic Workflows, Tool Calling, MCP, Prompt Engineering, Multi-Agent Systems, LangChain, LangGraph, Context Engineering, LlamaIndex, AutoGen, CrewAI, Structured Outputs, A2A, Google ADK, Harness Engineering, OpenAI Agents SDK, DSPy, Claude Agent SDK |
-| **LLM APIs and platforms** | OpenAI API, Anthropic API, Amazon Bedrock, Azure AI Foundry, Vertex AI, Amazon SageMaker, Google Gemini, Microsoft Copilot Studio, Microsoft Copilot, Hugging Face, OpenRouter |
-| **Integration and automation** | System Integration, Business Process Automation, REST APIs, Human-in-the-Loop, Salesforce, n8n, Zapier, ServiceNow, SAP, CRM Integration |
-| **RAG and search** | Vector Databases, Embeddings, Hybrid Search, Semantic Search, Knowledge Graphs, Elasticsearch, Pinecone, Reranking, pgvector, Neo4j, Weaviate, Qdrant, FAISS, Chroma, GraphRAG |
-| **Evals and observability** | LLM Evals, Model Monitoring, Benchmarking, LangSmith, OpenTelemetry, LLM-as-a-Judge, Grafana, Prometheus, Langfuse, Golden Datasets, ragas, DeepEval, Braintrust, Human Annotation, Eval-Driven Development, Promptfoo, Label Studio |
-| **AI safety and governance** | Security and Access Control, AI Governance and Compliance, Guardrails, Responsible AI, Data Privacy, Prompt Injection Defense, Red Teaming |
-| **Fine-tuning** | PyTorch, SFT, Transformers, Multimodal LLMs, Reinforcement Learning, PEFT, LoRA, Distillation, Synthetic Data, RLHF, TRL, DPO, Axolotl, Small Language Models |
-| **Inference** | GPU, Model Serving, Quantization, vLLM, TensorRT, Triton, CUDA, ONNX, SGLang, bitsandbytes |
-| **ML and experiments** | TensorFlow, Deep Learning, scikit-learn, Time Series, Feature Engineering, NLP, Statistics, Statistical Hypothesis Testing, Computer Vision, pandas, NumPy, A/B Testing, XGBoost, OpenCV, Optuna, CatBoost |
-| **MLOps** | LLMOps, MLflow, Model Deployment, Weights & Biases, ClearML, DVC, Hydra |
-| **Data engineering** | Data Pipelines, Data Governance, Databricks, Snowflake, Data Modeling, Data Visualization, Spark, Kafka, BigQuery, Apache Airflow |
-| **Software engineering** | Python, SQL, Distributed Systems, Microservices, TypeScript, JavaScript, Back-End Development, System Design, Agile, Full-Stack Development, PostgreSQL, React, C++, FastAPI, Node.js, Pydantic, Redis, Next.js |
-| **AI coding** | Claude Code, Cursor, GitHub Copilot, Codex |
+| **Cloud and DevOps** | [14 names] |
+| **LLM agents** | [18 names] |
+| **LLM APIs and platforms** | [11 names] |
+| **Integration and automation** | [10 names] |
+| **RAG and search** | [15 names] |
+| **Evals and observability** | [17 names] |
+| **AI safety and governance** | [7 names] |
+| **Fine-tuning** | [14 names] |
+| **Inference** | [10 names] |
+| **ML and experiments** | [16 names] |
+| **MLOps** | [7 names] |
+| **Data engineering** | [10 names] |
+| **Software engineering** | [18 names] |
+| **AI coding** | [4 names] |
+
 
 ## 🛠️ Open-source projects
 
@@ -64,22 +65,22 @@ I'm an AI Solutions Architect with 5+ years of client AI delivery. I turn a busi
   </tr>
   <tr>
     <td><b>BotLLM</b></td>
-    <td>A Telegram RAG agent that answers questions about a company's services</td>
+    <td>[sentence, 11 words]</td>
     <td><a href="https://github.com/allseeteam/allsee-info-bot"><img src="./assets/chips/code.svg" alt="Code"></a></td>
   </tr>
   <tr>
     <td><b>YandexGPT Python SDK</b></td>
-    <td>An async Python client for the YandexGPT API</td>
+    <td>[sentence, 8 words]</td>
     <td><a href="https://github.com/allseeteam/yandexgpt-python"><img src="./assets/chips/code.svg" alt="Code"></a> <a href="https://pypi.org/project/yandexgpt-python/"><img src="./assets/chips/pypi.svg" alt="PyPI"></a></td>
   </tr>
   <tr>
     <td><b>AI Secretary</b></td>
-    <td>A Telegram assistant that transcribes and summarizes meetings</td>
+    <td>[sentence, 8 words]</td>
     <td><a href="https://github.com/allseeteam/ai-secretary"><img src="./assets/chips/code.svg" alt="Code"></a></td>
   </tr>
   <tr>
     <td><b>Personal CRM</b></td>
-    <td>A personal CRM with a Kanban board and a relationship graph</td>
+    <td>[sentence, 11 words]</td>
     <td><a href="https://github.com/PE51K/personal-crm"><img src="./assets/chips/code.svg" alt="Code"></a></td>
   </tr>
 </table>
@@ -125,56 +126,56 @@ I'm an AI Solutions Architect with 5+ years of client AI delivery. I turn a busi
   </tr>
   <tr>
     <td><b>"Working Title" Hackathon 2025</b></td>
-    <td>🥉&nbsp;3rd</td>
-    <td>A preview of what working at a company feels like</td>
+    <td>[sentence, 1 words]</td>
+    <td>[sentence, 10 words]</td>
     <td><a href="https://github.com/bukhanka/hruhruhru"><img src="./assets/chips/code.svg" alt="Code"></a> <a href="https://drive.google.com/file/d/1P3zbw5J3otgPf4enr0L1IstLkWI2LJkw/view?usp=sharing"><img src="./assets/chips/certificate.svg" alt="Certificate"></a></td>
   </tr>
   <tr>
     <td><b>Digital Transformation Leaders 2025</b></td>
-    <td>🥉&nbsp;3rd</td>
-    <td>An LLM agent that builds data pipelines</td>
+    <td>[sentence, 1 words]</td>
+    <td>[sentence, 7 words]</td>
     <td><a href="https://github.com/PE51K/lct-hack-2025"><img src="./assets/chips/code.svg" alt="Code"></a> <a href="https://drive.google.com/file/d/1pmEuRKfoVlcCeuAwX-DAJsn0ru5dAn3D/view?usp=sharing"><img src="./assets/chips/certificate.svg" alt="Certificate"></a></td>
   </tr>
   <tr>
     <td><b>AI Product Hack 2025</b></td>
-    <td>🥇&nbsp;1st</td>
-    <td>An AI career coach</td>
+    <td>[sentence, 1 words]</td>
+    <td>[sentence, 4 words]</td>
     <td><a href="https://github.com/denisalpino/AITHachathon"><img src="./assets/chips/code.svg" alt="Code"></a> <a href="https://drive.google.com/file/d/19cAOVOapiwOCh_LU5l_WOXew-tOJexnI/view?usp=sharing"><img src="./assets/chips/certificate.svg" alt="Certificate"></a></td>
   </tr>
   <tr>
     <td><b>LLM Coding Challenge 2025</b></td>
-    <td>🥈&nbsp;2nd</td>
-    <td>A report on developers' code quality</td>
+    <td>[sentence, 1 words]</td>
+    <td>[sentence, 6 words]</td>
     <td><a href="https://github.com/AGI-in-2024/llm_coding_challenge"><img src="./assets/chips/code.svg" alt="Code"></a> <a href="https://drive.google.com/file/d/12yMFQXzp_wukbWQN1I59NB6knd0BkQVs/view?usp=sharing"><img src="./assets/chips/certificate.svg" alt="Certificate"></a></td>
   </tr>
   <tr>
     <td><b>Digital Breakthrough 2024, National Finals</b></td>
-    <td>🥇&nbsp;1st</td>
-    <td>A video tagging system for editors</td>
+    <td>[sentence, 1 words]</td>
+    <td>[sentence, 6 words]</td>
     <td><a href="https://github.com/AGI-in-2024/AI-Video-Analysis"><img src="./assets/chips/code.svg" alt="Code"></a> <a href="https://drive.google.com/file/d/1lBvni3fFfGRgwPtrkvDX31CRQNJIVUuD/view?usp=sharing"><img src="./assets/chips/certificate.svg" alt="Certificate"></a></td>
   </tr>
   <tr>
     <td><b>AI Product Hack 2024</b></td>
-    <td>🥇&nbsp;1st</td>
-    <td>A product card generator for an online store</td>
+    <td>[sentence, 1 words]</td>
+    <td>[sentence, 8 words]</td>
     <td><a href="https://github.com/PE51K/ai-product-hack-2024"><img src="./assets/chips/code.svg" alt="Code"></a> <a href="https://drive.google.com/file/d/1F20WtVBBl6RCzszugy_UtO-bhDV0XY1k/view?usp=sharing"><img src="./assets/chips/certificate.svg" alt="Certificate"></a></td>
   </tr>
   <tr>
     <td><b>AI Generative Product Hack 2023</b></td>
-    <td>🥇&nbsp;1st in&nbsp;case</td>
-    <td>An LLM analyzer of advertising campaigns</td>
+    <td>[sentence, 2 words]</td>
+    <td>[sentence, 6 words]</td>
     <td><a href="https://drive.google.com/file/d/1Y6OgeLA4RfYE2LQRlDv9Jttaa8zZj4QV/view?usp=sharing"><img src="./assets/chips/certificate.svg" alt="Certificate"></a></td>
   </tr>
   <tr>
     <td><b>FinnoDays 2023</b></td>
-    <td>🥇&nbsp;1st in&nbsp;case</td>
-    <td>A personalized cashback system for a bank</td>
+    <td>[sentence, 2 words]</td>
+    <td>[sentence, 7 words]</td>
     <td><a href="https://github.com/AlexStr94/finodays"><img src="./assets/chips/code.svg" alt="Code"></a> <a href="https://drive.google.com/file/d/1JpEtCO2Jpou1cQzICTJ2cX31l5Irrdzc/view?usp=sharing"><img src="./assets/chips/certificate.svg" alt="Certificate"></a></td>
   </tr>
   <tr>
     <td><b>Digital Breakthrough 2023, Southern Federal District</b></td>
-    <td>🥇&nbsp;1st</td>
-    <td>A forecaster of macro-financial model parameters</td>
+    <td>[sentence, 1 words]</td>
+    <td>[sentence, 6 words]</td>
     <td><a href="https://drive.google.com/file/d/1CkjEtedA5DT1NeSmxuGtiAhXybYbVfaL/view?usp=sharing"><img src="./assets/chips/certificate.svg" alt="Certificate"></a></td>
   </tr>
 </table>
