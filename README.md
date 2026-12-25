@@ -20,13 +20,15 @@ I'm a Solutions Architect at [AllSee](https://en.allsee.team) with 5+ years of c
 
 | System | Result |
 |---|---|
-| **Multi-agent system that plans doctor referral routes** | Live two months after the first call. Serves 2,000+ families with premature babies |
-| **RAG for legal consultations** | Finds the right passage among 2,000,000+ documents and 1.5 TB of data. Lawyers who use it close 23.4% more consultations |
-| **AI agent for furniture selection** | Works with the client's CRM and catalog, with guardrails and handoff to a manager. Closes 81% of incoming requests on its own |
-| **Copilot for commercial proposals** | Used by 17 of the client's 19 sales managers after two training workshops. Deals won with it grew by 12.7% |
-| **Fine-tuned open-weight LLM for incoming email** | Finds requests for commercial proposals and saves the sales team about 5,520 hours a year |
-| **AI agent for healthy meal selection** | 6,000+ customers. After A/B tests, order conversion rose by 18% and cost per conversation fell by 37.6% |
-| **Streaming forecast for a US music investment fund** | Analysts pick catalogs with it, and the ROI of those catalogs grew by 11.3% |
+| **Multi-agent system on Azure that plans doctor referral routes** | Built with LangGraph and MCP. Live two months after the first call, it serves 2,000+ families with premature babies |
+| **RAG on AWS for legal consultations** | Amazon Bedrock and a vector database find the right passage among 2,000,000+ documents. Lawyers who use it close 23.4% more consultations |
+| **Data pipeline on Databricks behind that RAG** | Spark jobs take 1.5 TB of legal documents through ETL into the vector database |
+| **AI platform on GCP with model serving** | Serves open-weight LLMs through one API, on GPU nodes in Kubernetes provisioned with Terraform |
+| **AI agent for furniture selection** | Works with the client's CRM and catalog through REST APIs, with guardrails and handoff to a manager. Closes 81% of incoming requests on its own |
+| **Copilot for commercial proposals in Microsoft 365** | Built with Copilot Studio. Used by 17 of the client's 19 sales managers after two training workshops, and deals won with it grew by 12.7% |
+| **Workflow automation for incoming sales email** | A fine-tuned open-weight LLM finds requests for commercial proposals and creates a lead in Salesforce for each. Saves the sales team about 5,520 hours a year |
+| **AI agent for healthy meal selection** | 6,000+ customers. After A/B tests of OpenAI and Claude models, order conversion rose by 18% and cost per conversation fell by 37.6% |
+| **Streaming forecast for a US music investment fund** | Trained in PyTorch on the fund's data in Snowflake. Analysts pick catalogs with it, and the ROI of those catalogs grew by 11.3% |
 
 ## How I work
 
@@ -170,9 +172,10 @@ I'm a Solutions Architect at [AllSee](https://en.allsee.team) with 5+ years of c
 | Area | Stack |
 |---|---|
 | **Cloud and deployment** | Azure, AWS, GCP, Kubernetes, Docker, Terraform |
-| **LLM platforms** | OpenAI, Claude, Amazon Bedrock, Azure AI Foundry, Vertex AI, Databricks |
-| **Agents and RAG** | MCP, LangGraph, LangChain, vector databases, Qdrant, Chroma, Langfuse |
-| **Engineering** | Python, SQL, TypeScript, FastAPI, PostgreSQL, REST APIs |
+| **LLM platforms** | OpenAI, Claude, Amazon Bedrock, Azure AI Foundry, Vertex AI, Copilot Studio |
+| **Agents and RAG** | MCP, LangGraph, LangChain, vector databases, Chroma |
+| **Data and integrations** | Databricks, Snowflake, Spark, Salesforce, Microsoft 365, REST APIs |
+| **Engineering** | Python, SQL, TypeScript, FastAPI, PostgreSQL |
 | **Models** | PyTorch, Transformers, vLLM, LoRA fine-tuning |
 | **AI coding** | Claude Code, Cursor, GitHub Copilot |
 
