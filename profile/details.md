@@ -24,12 +24,3 @@
 
 - **Private contributions:** shown
 - **Achievements:** shown
-
-## Pinned repositories
-
-1. **allseeteam/allsee-info-bot:** A Telegram RAG agent that answers questions about a company's services
-2. **PE51K/udcs-in-llm-agents:** LLM agents that ask for clarification on an underspecified task instead of guessing
-3. **PE51K/lct-hack-2025:** An LLM agent that builds data pipelines
-4. **allseeteam/ai-secretary:** A Telegram assistant that transcribes and summarizes meetings
-5. **allseeteam/yandexgpt-python:** An async Python client for the YandexGPT API
-6. **PE51K/ai-product-hack-2024:** A product card generator for an online store
