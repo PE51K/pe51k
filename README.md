@@ -14,7 +14,7 @@
 
 ## About me
 
-I'm a Solutions Architect with 5+ years of customer-facing AI delivery. I turn a business process into an AI system in production, from technical discovery and the proposal to solution design, a pilot and implementation. I have owned 30+ client projects this way, and 93% of them reached production.
+I'm a Solutions Architect with 5+ years of customer-facing AI delivery. I turn a business process into an AI system in production, from technical discovery and the proposal to solution design, a pilot and implementation. I have owned 30+ client projects this way, and 93% of them reached production. I work in English and Russian.
 
 ## What I design
 
@@ -31,27 +31,28 @@ I'm a Solutions Architect with 5+ years of customer-facing AI delivery. I turn a
 
 ## How I deliver
 
-1. In discovery I map how a team works today and rank the use cases by business value.
+1. In discovery I map how a team works today on a whiteboard and rank the use cases by business value.
 2. I scope the project with the client, weigh the trade-offs and write the technical proposal.
 3. A proof of concept comes fast, so people react to something real.
 4. Evals turn "it works" into a score on thousands of user questions before release.
-5. I take the system to production with the software engineering team, train the client's staff and turn their product feedback into the next release.
+5. I take the system to production with the software engineering team, train the client's staff, and their product feedback influences the next release.
 
 ## Skills and tech stack
 
 | Area | Stack |
 |---|---|
-| Consulting | Pre-Sales, Stakeholder Management, Executive Communication, Requirements Gathering, Workshops, Demos, Presentations, Trusted Advisor, Problem-Solving, Relationship Building, Partnerships, Customer Success, Customer Experience, Go-to-Market, Thought Leadership |
-| Solution architecture | Technical Architecture, Enterprise Architecture, Reference Architectures, Cloud Architecture, Data Architecture, Enterprise Applications, Enterprise AI, SaaS, Scalability, Reliability, Security, Legacy Modernization, Cloud Migration, Cost Optimization |
-| Delivery | Project Management, Technical Leadership, Cross-Functional Collaboration, Product Roadmap, Prioritization, Prototypes, Production Deployment, Solution Delivery, AI Adoption, Technical Enablement, Technical Documentation, Troubleshooting, KPIs, ROI |
+| Consulting and pre-sales | Pre-Sales, Stakeholder Management, Executive Communication, Requirements Gathering, Scoping, Workshops, Demos, Presentations, Storytelling, Relationship Building, Partnerships, Go-to-Market, Competitive Positioning |
+| Adoption and customer success | AI Strategy, AI Adoption, Technical Enablement, Training Sessions, Change Management, Trusted Advisor, Customer Success, Customer Experience, User Experience, Thought Leadership |
+| Solution architecture | Technical Architecture, Enterprise Architecture, Reference Architectures, Architecture Standards, Cloud Architecture, Data Architecture, Enterprise Applications, Enterprise AI, SaaS, On-Premises, Real-Time Systems, Scalability, Reliability, Latency, Security, Legacy Modernization, Cloud Migration, Cost Optimization |
+| Delivery | Project Management, Product Management, Technical Leadership, Team Leadership, Cross-Functional Collaboration, Agile, Risk Management, Functional Requirements, Design Documents, Product Roadmap, Prioritization, Prototypes, Production Deployment, Solution Delivery, Technical Documentation, Problem-Solving, KPIs, ROI |
 | Cloud platforms and DevOps | Azure, AWS, GCP, CI/CD, Kubernetes, Containers, Infrastructure as Code, Terraform, Docker, GitHub |
-| Software development | Python, SQL, REST APIs, SDKs, JavaScript, Microservices, Event-Driven Architecture, Distributed Systems, TypeScript, Java |
-| Agentic AI | Agent Orchestration, Agentic Workflows, Prompt Engineering, MCP, Guardrails, Tool Calling, Human-in-the-Loop, Multi-Agent Systems, LangChain, LangGraph |
+| Software development | Python, SQL, REST APIs, SDKs, JavaScript, TypeScript, Java, Backend, Microservices, Event-Driven Architecture, Distributed Systems, Performance Optimization, Code Review, Automated Testing, Logging, Debugging, Troubleshooting |
+| Agentic AI | Agent Orchestration, Agentic Workflows, Process Automation, Prompt Engineering, MCP, Guardrails, Tool Calling, Human-in-the-Loop, Multi-Agent Systems, LangChain, LangGraph |
 | Generative AI platforms | LLM APIs, OpenAI, Anthropic Claude, Amazon Bedrock, Microsoft Copilot, Copilot Studio, Power Platform, Azure OpenAI |
-| RAG and search | RAG, Information Retrieval, Vector Databases, Embeddings, Semantic Search |
-| Data engineering and integration | Data Pipelines, Data Analysis, CRM, Databricks, Salesforce, Data Modeling, Snowflake, ERP, Microsoft 365, Spark, ServiceNow |
-| Evals and governance | AI Governance, Compliance in Regulated Industries, Observability, Data Privacy, Evals, Responsible AI, Data Governance |
-| Machine learning | MLOps, Fine-Tuning, GPU, PyTorch |
+| RAG and search | RAG, Information Retrieval, Vector Databases, Embeddings, Semantic Search, Grounding |
+| Data engineering and integration | Data Pipelines, Data Analysis, CRM, Databricks, Salesforce, Data Modeling, Snowflake, ERP, Microsoft 365, Spark, ServiceNow, Data Quality, Big Data, Dashboards |
+| Evals and governance | AI Governance, Compliance in Regulated Industries, HIPAA, Observability, Auditability, Cybersecurity, Data Privacy, Evals, Responsible AI, Data Governance |
+| Machine learning | MLOps, Data Science, Experimentation, Fine-Tuning, Inference, GPU, PyTorch |
 | AI coding | Claude Code, GitHub Copilot, Cursor |
 
 ## Open-source projects
