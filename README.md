@@ -14,7 +14,7 @@
 
 ## About me
 
-I'm a customer-facing Solutions Architect with 5+ years of enterprise AI delivery. I design AI agents, LLM applications and RAG, integrate them with a client's systems and take them to production. I have owned 30+ client projects from technical discovery and pre-sales to implementation, and 93% of them reached production. I work with stakeholders up to C-level and lead cross-functional teams of up to 20 people, in English and Russian.
+I'm a customer-facing Solutions Architect with 5+ years in enterprise AI consulting. I design AI agents, LLM applications and RAG, integrate them with a client's enterprise applications and take them to production. I have owned 30+ client projects from technical discovery and pre-sales to implementation, and 93% of them reached production. I work with stakeholders up to C-level and lead cross-functional teams of up to 20 people, in English and Russian.
 
 ## What I design
 
@@ -24,33 +24,36 @@ I'm a customer-facing Solutions Architect with 5+ years of enterprise AI deliver
 - Data pipelines and data platforms in Databricks and Spark. One prepares 1.5 TB of legal documents for AI search, and another does document processing, so contracts and invoices arrive in the ERP as structured data.
 - Enterprise integrations over REST APIs and MCP. A furniture store's support chatbot works directly with the CRM and the ERP, closes 81% of requests on its own and leaves the difficult ones to people.
 - AI platforms that put model serving on Kubernetes behind one API with access control and monitoring. An open-weight model runs there at an eighth of the cost of the proprietary one it replaced.
-- Workflow automation that takes routine work off a team. A fine-tuned PyTorch model finds requests for proposals in incoming sales email and saves about 5,520 hours a year.
+- Workflow and process automation that takes routine work off a team. A fine-tuned PyTorch model finds requests for proposals in incoming sales email and saves about 5,520 hours a year.
 - Guardrails that keep an agent within its role and stop prompt injection. After they went live together with evals, support tickets about errors of the doctor referral system fell by 63%.
 - Copilots and internal tools for daily work. Sales managers write commercial proposals with one in React and win 12.7% more deals.
-- Evals that score each release on thousands of user questions and show which model is worth its price. They cut the cost of a conversation with the meal assistant by 37.6%.
+- Evals that score each release on thousands of user questions and show which model is worth its price. A cheaper model passed them, and a conversation with the meal assistant now costs 37.6% less.
 - Forecasting models on Snowflake data that show an investment fund which music catalogs to buy. ROI of the catalogs it bought this way grew by 11.3%.
 
 ## How I deliver
 
-1. Technical discovery is a workshop at the whiteboard. I map how a team works today, write down the functional requirements and lead the prioritization of use cases by business value.
-2. Pre-sales starts with scoping. I weigh the trade-offs and write a proposal with the business case, the KPIs and the expected ROI.
-3. A demo of the proof of concept comes fast, so people react to something real before the solution design is final.
-4. I run the project in agile sprints on a shared product roadmap and mentor the software engineering team. Coding agents such as Claude Code write the routine code, and engineers review it.
-5. Production deployment comes with documentation, monitoring and reliability targets.
-6. After launch I hold training sessions, help the client with change management and stay their trusted advisor. Product feedback influences the next release.
+1. Technical discovery is a workshop at the whiteboard. I map the business processes, write down the functional requirements and lead the prioritization of use cases by business value. It ends with stakeholder alignment on what to build first.
+2. Pre-sales starts with scoping. The proposal holds the business case, the KPIs, the expected ROI, the trade-offs and a comparison with competitors. An AI strategy shows what comes after the first release.
+3. A prototype comes fast. People see it in a demo and react to something real before the solution design is final, and the proof of concept then runs on the client's own data.
+4. During the build I take on technical leadership and project management. I write the design documents and architecture standards, plan agile sprints with the client's product management and mentor the software engineering team. Coding agents such as Claude Code write the routine code, and engineers do the code review.
+5. Production deployment comes with documentation, monitoring, a troubleshooting guide and targets for reliability, scalability and cost efficiency. In regulated industries a risk assessment comes before it.
+6. AI adoption is the last part of solution delivery. I hold training sessions for the users and enablement sessions for the engineers, help with change management and stay the client's trusted advisor. Product feedback influences the next release on the roadmap.
+7. When a client sells the system to its own customers, I help with the customer experience and the go-to-market, from presentations with technology partners to customer success.
 
 ## Skills and tech stack
 
 | Area | Stack |
 |---|---|
-| Solution architecture | Cloud Platforms, Systems Integration, Scalability, Solution Architecture, Security, APIs, Enterprise Applications, Integration Patterns, Technical Architecture, Reliability, Solution Design, Cost Optimization, Cloud Architecture, SaaS, Reference Architectures, Legacy Modernization, Enterprise Architecture, Cloud Migration, Data Architecture, Real-Time Systems, Distributed Systems, Architecture Standards, Event-Driven Architecture, On-Premises |
-| Consulting and delivery | Implementation, Stakeholder Management, Consulting, Technical Discovery, Pre-Sales, AI Adoption, Proof of Concept, Mentoring, Product Roadmap, Demos, Workshops, Presentations, Technical Documentation, Requirements Gathering, Technical Leadership, Technical Enablement, Customer Success, Prototypes, Digital Transformation, Solution Delivery, Project Management, Go-to-Market, AI Strategy, Risk Management |
-| AI agents and LLMs | AI Agents, LLM, Agentic AI, Generative AI, Agent Orchestration, RAG, Agentic Workflows, Prompt Engineering, MCP, OpenAI, Information Retrieval, Anthropic Claude, Tool Calling, Human-in-the-Loop, Vector Databases, Microsoft Copilot, Amazon Bedrock, LangChain, Embeddings, Copilot Studio, LLM APIs, LangGraph, Azure OpenAI, Azure AI Foundry, Gemini |
-| Software development | Automation, Python, AI-Assisted Development, Troubleshooting, REST APIs, Microservices, JavaScript, TypeScript, Java, Claude Code, GitHub Copilot, Code Review, Performance Optimization, Backend, Automated Testing, Cursor, SDKs, C#, React, Webhooks, Node.js |
-| Cloud and DevOps | Azure, AWS, GCP, CI/CD, DevOps, Kubernetes, Containers, Infrastructure as Code, Terraform, Docker, GitHub, Entra, Git, Linux |
-| Governance and evals | AI Governance, Compliance, Identity and Access, Observability, Data Privacy, Evals, Guardrails, Responsible AI, Regulated Industries, Data Governance, Auditability, Cybersecurity |
-| Data and enterprise software | Data Analysis, Data Platforms, SQL, Data Pipelines, CRM, Databricks, Data Engineering, Salesforce, Data Modeling, Snowflake, ERP, Microsoft 365, Spark, Power Platform, Data Quality, Big Data, ServiceNow, Power BI, Low-Code, Oracle, SAP, Microsoft Fabric, PostgreSQL |
-| Machine learning | Machine Learning, MLOps, Latency, Data Science, Inference, Fine-Tuning, GPU, Experimentation, PyTorch, SageMaker, TensorFlow |
+| Architecture | Cloud Platforms, Solution Architecture, Integration Patterns, Technical Architecture, Cloud Architecture, SaaS, Reference Architectures, Legacy Modernization, Enterprise Architecture, Cloud Migration, Data Architecture, Real-Time Systems, Microservices, Distributed Systems, Event-Driven Architecture, On-Premises |
+| AI agents and LLMs | AI Agents, LLM, Agentic AI, Generative AI, Agent Orchestration, RAG, Agentic Workflows, Prompt Engineering, MCP, Information Retrieval, Tool Calling, Human-in-the-Loop, Vector Databases, LangChain, Embeddings, Vector Search, LangGraph |
+| AI platforms | OpenAI, Anthropic Claude, Microsoft Copilot, Amazon Bedrock, Copilot Studio, LLM APIs, Azure OpenAI, SageMaker, Azure AI Foundry, Gemini |
+| Cloud and DevOps | Azure, AWS, GCP, CI/CD, Observability, DevOps, Kubernetes, Containers, Infrastructure as Code, Terraform, Docker, Linux |
+| Software development | APIs, Python, REST APIs, JavaScript, TypeScript, Java, Performance Optimization, Backend, Automated Testing, SDKs, GitHub, C#, React, Webhooks, Node.js, Git |
+| AI coding | AI-Assisted Development, Claude Code, GitHub Copilot, Cursor |
+| Security and governance | Security, AI Governance, Compliance, Identity and Access, Data Privacy, Guardrails, Responsible AI, Data Governance, Auditability, Cybersecurity, Entra |
+| Data | Data Analysis, Data Platforms, SQL, Data Pipelines, Databricks, Databases, Data Engineering, Data Modeling, Snowflake, Spark, Data Quality, Big Data, Power BI, Microsoft Fabric, PostgreSQL |
+| Enterprise software | CRM, Salesforce, ERP, Microsoft 365, Power Platform, ServiceNow, Low-Code, Oracle, SAP |
+| Machine learning | Machine Learning, MLOps, Latency, Data Science, Inference, Fine-Tuning, GPU, Experimentation, PyTorch, TensorFlow |
 
 ## Open-source projects
 
