@@ -8,7 +8,7 @@
 
 - **Name:** Gregory Matsnev
 - **Pronouns:** he/him
-- **Bio:** Solutions Architect @allseeteam. AI agents, RAG and copilots, from technical discovery to production. 30+ client projects, 93% of them in production
+- **Bio:** Solutions Architect @allseeteam. AI agents, LLM applications and RAG, from technical discovery to production. 30+ client projects, 93% of them in production
 - **Company:** @allseeteam
 - **Location:** Belgrade, Serbia
 - **Display current local time:** yes
