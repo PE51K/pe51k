@@ -14,7 +14,7 @@
 
 ## About me
 
-I'm a customer-facing Solutions Architect with 5+ years of enterprise AI delivery. I turn a business process into an AI system in production, from technical discovery and the proposal to solution design, a pilot and implementation. I have owned 30+ client projects this way, and 93% of them reached production. I work with stakeholders up to C-level and lead cross-functional teams of up to 20 people.
+I'm a customer-facing Solutions Architect with 5+ years of enterprise AI delivery. I turn a business process into an AI system in production, from technical discovery and the proposal to solution design, a pilot and implementation. I have owned 30+ client projects this way, and 93% of them reached production. I work with stakeholders up to C-level and lead cross-functional teams of up to 20 people, in English and Russian.
 
 ## What I design
 
