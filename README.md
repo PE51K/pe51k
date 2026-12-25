@@ -14,7 +14,7 @@
 
 ## About me
 
-I'm a Solutions Architect with 5+ years of customer-facing enterprise AI delivery. I turn a business process into an AI system in production, from technical discovery and the proposal to solution design, a pilot and implementation. I have owned 30+ client projects this way, and 93% of them reached production. I work with stakeholders up to C-level and lead cross-functional teams of up to 20 people, in English and Russian.
+I'm a customer-facing Solutions Architect with 5+ years of enterprise AI delivery. I turn a business process into an AI system in production, from technical discovery and the proposal to solution design, a pilot and implementation. I have owned 30+ client projects this way, and 93% of them reached production. I work with stakeholders up to C-level and lead cross-functional teams of up to 20 people.
 
 ## What I design
 
@@ -34,12 +34,12 @@ I'm a Solutions Architect with 5+ years of customer-facing enterprise AI deliver
 
 ## How I deliver
 
-1. Technical discovery is a workshop at the whiteboard. I map how a team works today, write down the functional requirements and help with the prioritization of use cases by business value.
-2. In pre-sales I do the scoping, weigh the trade-offs and write a proposal with the business case, the KPIs and the expected ROI.
+1. Technical discovery is a workshop at the whiteboard. I map how a team works today, write down the functional requirements and lead the prioritization of use cases by business value.
+2. Pre-sales starts with scoping. I weigh the trade-offs and write a proposal with the business case, the KPIs and the expected ROI.
 3. A demo of the proof of concept comes fast, so people react to something real.
 4. Evals turn "it works" into a score on thousands of user questions before release.
 5. I run the project in agile sprints on a shared product roadmap and take the system to production with the software engineering team.
-6. After launch I hold training sessions and support the change management. The client's product feedback influences the next release.
+6. After launch I hold training sessions and help the client with change management. Their product feedback influences the next release.
 
 ## Skills and tech stack
 
